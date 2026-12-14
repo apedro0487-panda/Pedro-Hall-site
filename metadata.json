@@ -1,0 +1,8 @@
+{
+  "name": "Meridian — Unified Community & Commerce Platform",
+  "description": "Production-grade unified commerce marketplace, hybrid advertising platform, community forum, real-time messaging, and role-based analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
